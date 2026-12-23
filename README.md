@@ -1,5 +1,7 @@
 # jev-use
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shitianfang-jev-use-4e0f714d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shitianfang-jev-use-4e0f714d)
+
 **English** | [简体中文](README.zh-CN.md)
 
 The best way for Claude Code, Codex, and [pi](https://github.com/badlogic/pi-mono)
